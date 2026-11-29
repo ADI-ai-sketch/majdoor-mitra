@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MazdoorMitra – Aapki Awaaz, Aapka Haq</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;800&family=Noto+Sans+Devanagari:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="onb" class="ov hide"><div class="in">
+ <div class="art" id="oart"></div><h1 id="oh"></h1><p id="op" class="sub"></p>
+ <div class="dots" id="odots"></div>
+ <button class="btn acc" id="onext" style="width:100%"></button>
+</div></div>
+
+<div id="langov" class="ov hide"><div class="in">
+ <h1>अपनी भाषा चुनें<br><small style="font-weight:400;color:var(--mute)">Choose your language</small></h1>
+ <div class="lang" id="langs"></div>
+</div></div>
+
+<div class="wrap">
+<header><div class="logo"><i>🛠</i><span>MazdoorMitra</span></div>
+<div class="tools"><button class="ib" id="bLang" aria-label="Language">🌐</button><button class="ib" id="bBig" aria-label="Large text">A+</button><button class="ib" id="bTheme" aria-label="Dark mode">🌓</button></div></header>
+<p class="tag">Aapki Awaaz, <b>Aapka Haq</b></p>
+
+<main>
+<section id="v-home">
+ <div class="hero">
+  <button class="mic" id="mic" aria-label="Speak">🎙</button>
+  <div class="cap" id="cap"></div><p class="sub" id="sub"></p>
+  <div class="wave" id="wave"><s></s><s></s><s></s><s></s><s></s><s></s><s></s></div>
+  <p id="live" class="sub" style="min-height:1.5em;font-weight:600;color:var(--ink)"></p>
+ </div>
+ <div class="txt"><input id="ti" placeholder="…" aria-label="Type your question"><button class="btn" id="go">➤</button></div>
+ <div id="ans"></div>
+ <h2 id="htopics"></h2><div class="grid" id="tiles"></div>
+ <h2 id="hex"></h2><div class="chips" id="chips"></div>
+</section>
+
+<section id="v-wage" class="hide">
+ <h2 id="wt"></h2>
+ <div class="card">
+  <label>State<select id="wst"><option>Maharashtra</option><option>Delhi</option><option>Karnataka</option><option>Uttar Pradesh</option><option>Tamil Nadu</option></select></label><br><br>
+  <label>Skill<select id="wsk"><option value="0">Unskilled / अकुशल</option><option value="1">Semi-skilled / अर्ध-कुशल</option><option value="2">Skilled / कुशल</option></select></label><br><br>
+  <label>₹ / day<input id="wpay" type="number" inputmode="numeric" placeholder="500"></label>
+  <div class="row"><button class="btn" id="wgo"></button></div>
+  <div id="wres"></div>
+  <p class="disc">⚠ SAMPLE dataset for demo only (illustrative rates). Real minimum wages differ by state, zone and industry: always confirm with your state labour department.</p>
+ </div>
+</section>
+
+<section id="v-scheme" class="hide">
+ <h2 id="st"></h2>
+ <div class="card"><div id="sbox"></div></div>
+</section>
+
+<section id="v-help" class="hide">
+ <h2 id="ht"></h2>
+ <div class="card"><ol class="st" id="hsteps"></ol>
+ <div class="row"><button class="btn acc" id="hcall">📞 14434</button><button class="btn alt" id="hread">🔊</button></div>
+ <p class="disc">Helpline numbers and offices vary by state. Keep proof: payslips, photos, messages, names of co-workers.</p></div>
+</section>
+</main>
+<footer>Built for India’s workers 🇮🇳 · General information, not legal advice</footer>
+</div>
+
+<nav class="bar">
+ <button data-v="home" class="a"><span>🎙</span><b id="n1"></b></button>
+ <button data-v="wage"><span>₹</span><b id="n2"></b></button>
+ <button data-v="scheme"><span>🪪</span><b id="n3"></b></button>
+ <button data-v="help"><span>⚖</span><b id="n4"></b></button>
+</nav>
+
+<script src="app.js"></script>
+</body>
+</html>
